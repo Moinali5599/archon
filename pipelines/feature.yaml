@@ -1,0 +1,2 @@
+title: "Paperless Preference Page UI Updates"
+description: "Implement the updated React components for the paperless preference page. Include the new toggle states for digital-only communication preferences and ensure the submission payload maps correctly to the backend."
